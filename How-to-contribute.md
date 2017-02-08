@@ -11,12 +11,12 @@
 * Implement new features
 
 ### How can I contribute as a 
-#### tester?
+#### Testers
 * Improve and modernize existing tests
 * Check our coverage reports and add more of them!
 * Bring new testing approaches and new kinds of tests: ex.: BDD, performance tests, etc.
 
-#### developer?
+#### Developers
 * help us fixing reported bugs as well as Findbugs and PMD issues
 * refactor existing code to make it more maintainable
 * refactor existing code to make it better
