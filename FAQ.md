@@ -3,7 +3,7 @@
 JSONLib was created as part of Sofía platform and was started by Esteban Cabezudo.
 
 ### Who works on this project?
-Cobertura is currently developed by
+JSONLib is currently developed by
 * Esteban cabezudo
 
 with help from other supporters of open source development. 
