@@ -9,7 +9,7 @@ Cobertura is currently developed by
 with help from other supporters of open source development. 
 
 ### Can I help?
-Yes! Just check out the most recent code from our [Git repository](https://github.com/cabezudo/JSONLib) and start hacking. Some ideas on how to contribute are detailed on [this page](https://github.com/abezudo/JSONLib/wiki/How-to-contribute)
+Yes! Just check out the most recent code from our [Git repository](https://github.com/cabezudo/JSONLib) and start hacking. Some ideas on how to contribute are detailed on [this page](https://github.com/cabezudo/JSONLib/wiki/How-to-contribute)
 
 ### Who should I contact with questions?
 I don't have mailing list yet. Please come back the next week. I promise.
