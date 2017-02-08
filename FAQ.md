@@ -21,7 +21,7 @@ I like to think JSONLib is very flexible. But, you tell me. Please.
 JSONLib should work on any platform with with Java 7 or newer. Nothing more.
 
 ## Usage
-Please. See the index.es.html for use. I put the english version here in a couple of weeks.
+Please. See the index.es.html for use. I'm going to put the english version here in a couple of weeks.
 Try first with a:
 
 ```java
