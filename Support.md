@@ -1,1 +1,1 @@
-We are woking in a page with a mailing list, foro and support form. Please come the next week. Thanks.
+We are woking in a page with a mailing list, forum and support form. Please come the next week. Thanks.
