@@ -1,6 +1,6 @@
 ## General
 ### Who started this project?
-Cobertura was created as part of Sofía platform. JSONLib was started by Esteban Cabezudo..
+JSONLib was created as part of Sofía platform and was started by Esteban Cabezudo..
 
 ### Who works on this project?
 Cobertura is currently developed by
