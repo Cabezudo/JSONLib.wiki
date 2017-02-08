@@ -9,7 +9,7 @@ You don't need nothing to run it.
 We don't have any mailing lists. Very soon we goin to have one.
 
 ### Report us issues and bugs!
-Did you find some bugs? Do you need support? Please check our [FAQ](https://github.com/cobertura/cobertura/wiki/FAQ) and visit our [Support page](https://github.com/cobertura/cobertura/wiki/Support)
+Did you find some bugs? Do you need support? Please check our [FAQ](https://github.com/Cabezudo/JSONLib/wiki/FAQ) and visit our [Support page](https://github.com/Cabezudo/JSONLib/wiki/Support)
 Visit the FAQ page before creating a bug!
 
 ### Contribute!
