@@ -1,4 +1,4 @@
-These items will be released in future versions of Cobertura.
+These items will be released in future versions of JSONLib.
 
 We would like to hear your opinion and ideas! To discuss this and other items, please check the issues list.
 
