@@ -6,7 +6,7 @@
 ### Do you have just some free minutes?
 * Contribute by fixing Findbugs and PMD issues
 * Add tests
-* Ask and document code! JSONLib code has complete javadocs but never is enough, which makes it difficult for new people to get quickly involved in the project. Documenting code is a great way to learn and help others.
+* Make questions and document code! JSONLib code has complete javadocs but it's never enough enough, which makes it difficult for new people to get quickly involved in the project. Documenting code is a great way to learn and help others.
 * Help us fixing bugs
 * Implement new features
 
