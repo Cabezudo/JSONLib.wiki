@@ -16,4 +16,4 @@ Visit the FAQ page before creating a bug!
 Check [how to contribute to JSONLib](https://github.com/Cabezudo/JSONLib/wiki/How-to-contribute)
 
 ## Using JSONLib
-I like to make the things easy. Just download the repository, add the JAR to your project library and use it. See the index.es.html file in documentation for examples. I promisse to translate it very soon.
+I like to make the things easy. Just download the repository, add the JAR to your project library and use it. See the index.es.html file in documentation for examples. I promise to translate it very soon.
